@@ -1,0 +1,79 @@
+import React from 'react';
+
+function Skills() {
+  const skills = {
+    Programming: [
+      { name: 'Java', icon: '/images/java.jpg' },
+      { name: 'SQL', icon: '/images/mysql.jpg' },
+      { name: 'Basic JavaScript', icon: '/images/Javascript.jpg' },
+      { name: 'Basic Dot net', icon: '/images/dotnet.png' },
+    ],
+    Frontend: [
+      { name: 'Basic React Js', icon: '/images/reactjs.jpg' },
+      { name: 'HTML5', icon: '/images/html.jpg' },
+      { name: 'CSS3', icon: '/images/css3.jpg' },
+      { name: 'Bootstrap', icon: '/images/bootstrap.jpg' },
+    ],
+    Backend: [
+      { name: 'Spring Boot', icon: '/images/netcoreNew.png' },
+      { name: 'Hibernate', icon: '/images/netcoreinfo.jpg' },
+      { name: 'Spring Data JPA', icon: '/images/netcoreNew.png' },
+      { name: 'Spring Security', icon: '/images/netcoreinfo.jpg' },
+      { name: 'OAuth2', icon: '/images/netcoreNew.png' },
+      { name: 'Keycloak', icon: '/images/netcoreinfo.jpg' },
+      { name: 'REST APIs', icon: '/images/netcoreNew.png' },
+    ],
+    Databases: [
+      { name: 'MongoDB', icon: '/images/mongodb.png' },
+      { name: 'MySQL', icon: '/images/mysql.jpg' },
+      { name: 'PostgreSQL', icon: '/images/mysql.jpg' },
+    ],
+    'Architecture & Version Control': [
+      { name: 'Microservices', icon: '/images/netcoreNew.png' },
+      { name: 'Kafka', icon: '/images/netcoreinfo.jpg' },
+      { name: 'Docker', icon: '/images/netcoreNew.png' },
+      { name: 'Git', icon: '/images/netcoreinfo.jpg' },
+      { name: 'GitHub', icon: '/images/netcoreNew.png' },
+    ],
+    'Developer Tools': [
+      { name: 'VS Code', icon: '/images/netcoreinfo.jpg' },
+      { name: 'IntelliJ IDEA', icon: '/images/netcoreNew.png' },
+      { name: 'Eclipse', icon: '/images/netcoreinfo.jpg' },
+      { name: 'Postman', icon: '/images/netcoreNew.png' },
+    ],
+  };
+
+  return (
+    <div className="container">
+      <h2 className="section-title fade-in delay-100">
+        My <span className="highlight-yellow">Skills</span>
+      </h2>
+      <div className="skills-grid">
+        {Object.entries(skills).map(([category, items], index) => (
+          <div
+            key={category}
+            className={`skill-card slide-in-up delay-${200 + index * 100}`} // Add staggered animation
+          >
+            <h3>{category}</h3>
+            <ul>
+              {items.map((item, i) => (
+                <li key={i} className="skill-item"> {/* Add a class for styling */}
+                  {item.icon && (
+                    <img
+                      src={item.icon}
+                      alt={item.name}
+                      className="skill-icon" // Class for the icon image
+                    />
+                  )}
+                  {item.name}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export default Skills;
