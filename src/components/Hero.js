@@ -110,7 +110,7 @@ function Hero() {
        {/* Hero image - rectangle with maindhananjay.png */}
        <div className="hero-image-container slide-in-right delay-400">
          <img
-           src="/images/maindhananjay.png"
+           src={process.env.PUBLIC_URL + "/images/maindhananjay.png"}
            alt="Dhananjay Kumar"
            className="hero-main-image"
          />

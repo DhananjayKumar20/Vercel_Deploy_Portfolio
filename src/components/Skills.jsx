@@ -3,7 +3,7 @@ import React from 'react';
 function Skills() {
   const skills = {
     Programming: [
-      { name: 'Java', icon: '/images/java.jpg' },
+      { name: 'Java', icon: '/images/netcoreNew.png' },
       { name: 'SQL', icon: '/images/mysql.jpg' },
       { name: 'Basic JavaScript', icon: '/images/Javascript.jpg' },
       { name: 'Basic Dot net', icon: '/images/dotnet.png' },
@@ -16,11 +16,11 @@ function Skills() {
     ],
     Backend: [
       { name: 'Spring Boot', icon: '/images/netcoreNew.png' },
-      { name: 'Hibernate', icon: '/images/netcoreinfo.jpg' },
+      { name: 'Hibernate', icon: '/images/netcoreNew.png' },
       { name: 'Spring Data JPA', icon: '/images/netcoreNew.png' },
-      { name: 'Spring Security', icon: '/images/netcoreinfo.jpg' },
+      { name: 'Spring Security', icon: '/images/netcoreNew.png' },
       { name: 'OAuth2', icon: '/images/netcoreNew.png' },
-      { name: 'Keycloak', icon: '/images/netcoreinfo.jpg' },
+      { name: 'Keycloak', icon: '/images/netcoreNew.png' },
       { name: 'REST APIs', icon: '/images/netcoreNew.png' },
     ],
     Databases: [
@@ -30,15 +30,15 @@ function Skills() {
     ],
     'Architecture & Version Control': [
       { name: 'Microservices', icon: '/images/netcoreNew.png' },
-      { name: 'Kafka', icon: '/images/netcoreinfo.jpg' },
+      { name: 'Kafka', icon: '/images/netcoreNew.png' },
       { name: 'Docker', icon: '/images/netcoreNew.png' },
-      { name: 'Git', icon: '/images/netcoreinfo.jpg' },
+      { name: 'Git', icon: '/images/netcoreNew.png' },
       { name: 'GitHub', icon: '/images/netcoreNew.png' },
     ],
     'Developer Tools': [
-      { name: 'VS Code', icon: '/images/netcoreinfo.jpg' },
+      { name: 'VS Code', icon: '/images/netcoreNew.png' },
       { name: 'IntelliJ IDEA', icon: '/images/netcoreNew.png' },
-      { name: 'Eclipse', icon: '/images/netcoreinfo.jpg' },
+      { name: 'Eclipse', icon: '/images/netcoreNew.png' },
       { name: 'Postman', icon: '/images/netcoreNew.png' },
     ],
   };
@@ -60,7 +60,7 @@ function Skills() {
                 <li key={i} className="skill-item"> {/* Add a class for styling */}
                   {item.icon && (
                     <img
-                      src={item.icon}
+                      src={process.env.PUBLIC_URL + item.icon}
                       alt={item.name}
                       className="skill-icon" // Class for the icon image
                     />

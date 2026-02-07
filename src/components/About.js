@@ -9,7 +9,7 @@ function About() {
       <div className="about-content">
         <div className="about-image-container fade-in delay-300">
           <img
-            src="/images/profiledhananjay.png"
+            src={process.env.PUBLIC_URL + "/images/profiledhananjay.png"}
             alt="Dhananjay Kumar"
             className="about-image"
           />
