@@ -4,6 +4,18 @@ function Experience() {
   const experiences = [
     {
       title: 'Java Developer',
+      company: 'Retax Infotech Pvt. Ltd',
+      duration: 'September 2025 – Present',
+      location: 'Remote',
+      description: [
+        'Developed a Zoho-type Cloud ERP Accounting Platform for school/education management using Java, Spring Boot, Hibernate, and MySQL, covering student management, invoicing, advance payments, refunds, payment receipts, user management, and expense management with a scalable multi-tenant architecture.',
+        'Designed a dynamic print/receipt generation system enabling automatic invoice payment receipts and advance payment receipts, improving document accuracy and reducing manual effort.',
+        'Implemented Redis caching to reduce database load, and integrated Apache Kafka with WebSockets to build an automated WhatsApp notification system alerting students/parents about overdue or pending invoice payments, improving fee collection follow-up.',
+        'Engineered secure RESTful APIs implementing advanced GST taxation modules (Interstate/Intrastate, Reverse Charge, TDS/TCS) and enterprise-grade authentication using Spring Security, JWT, and RBAC, along with production-level query optimization and performance tuning to improve system throughput.'
+      ],
+    },
+    {
+      title: 'Java Developer',
       company: 'SolSoN Tech Pvt Ltd',
       duration: 'March 2025 - June 2025',
       location: 'Meerut',

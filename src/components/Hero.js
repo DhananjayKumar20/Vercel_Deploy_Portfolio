@@ -92,7 +92,7 @@ function Hero() {
         </p>
         <div className="hero-buttons">
           <a
-            href="https://drive.google.com/file/d/1DBmp5RP6p3CYdsk84yv0vF64JguBYx4D/view?usp=drivesdk"
+            href="https://drive.google.com/file/d/1DqaonUfA5luyKIhIlXYKK_n7WmCmlSSE/view?usp=sharing"
             className="btn btn-primary slide-in-up delay-500"
             target="_blank"
             rel="noopener noreferrer"
